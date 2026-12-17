@@ -6,6 +6,8 @@ metadata:
   labels:
     app.kubernetes.io/part-of: aos-argocd
 data:
+  data:
   ENTORNO: desarrollo
   CATALOGO_MENSAJE: Servicio de catalogo disponible
   PEDIDOS_MENSAJE: Servicio de pedidos disponible
+  USUARIOS_MENSAJE: Servicio de usuarios disponible
